@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bitcoin — The World's Group Chat</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <div class="brand">
+                ₿   BITCOIN, A GROUP CHAT
+                <br/>
+                <br/>
+                Bitcoin IS NOT money, it IS a message exchange system (which can be used as money).
+            </div>
+            <div>
+                <button id="mode">
+                    Free play
+                </button>
+                <button id="reset">
+                    Restart
+                </button>
+            </div>
+        </header>
+        <h1>
+            The world's group chat.
+        </h1>
+        <p>
+            Imagine a conversation that belongs to nobody and can be read by everybody.<br>Tom has sent messages right now... he mentions @Alice and @Bob
+        </p>
+        <section class="lesson" id="lesson">
+            <div class="progress" id="progress">
+            </div>
+            <small class="brand" id="chapter">
+            </small>
+            <h2 id="heading">
+            </h2>
+            <p id="copy">
+            </p>
+            <div class="nav">
+                <button id="back">
+                    Back
+                </button>
+                <span id="hint">
+                </span>
+                <button class="primary" id="next">
+                    Next →
+                </button>
+            </div>
+        </section>
+        <div class="desktop">
+            <section class="window chat" id="chatwin">
+                <div class="phone-status">
+                    <span>
+                        9:41
+                    </span>
+                    <span>
+                        ▮▮▮ ▰
+                    </span>
+                </div>
+                <div class="bar">
+                    <span class="symbol">
+                        💬
+                    </span>
+                    <div>
+                        <b>
+                            Bitcoin group chat
+                        </b>
+                        <small>
+                            Worldwide · Public · No administrator
+                        </small>
+                    </div>
+                </div>
+                <div class="tabs">
+                    <button id="history">
+                        Group chat
+                    </button>
+                    <button id="waiting">
+                        Waiting room
+                    </button>
+                </div>
+                <div aria-live="polite" class="messages" id="messages">
+                </div>
+                <div class="foot">
+                    🌐 Anyone can read the conversation.
+                </div>
+                <div class="homebar">
+                </div>
+            </section>
+            <section class="window" id="walletwin">
+                <div class="object-label">
+                    Message Crafting and Signing device ("wallet")
+                </div>
+                <div class="wallet-stage" id="walletstage">
+                    <svg aria-hidden="true" class="person-art" preserveAspectRatio="xMidYMid meet" viewBox="0 0 440 340">
+                        <defs>
+                            <lineargradient id="shirt" x1="0" x2="1" y1="0" y2="1">
+                                <stop stop-color="#567d76">
+                                </stop>
+                                <stop offset="1" stop-color="#243e42">
+                                </stop>
+                            </lineargradient>
+                            <lineargradient id="skin" x1="0" x2="1" y1="0" y2="1">
+                                <stop stop-color="#e8b38e">
+                                </stop>
+                                <stop offset="1" stop-color="#ad7357">
+                                </stop>
+                            </lineargradient>
+                        </defs>
+                        <!-- Neck (drawn first so chin sits cleanly on top) -->
+                        <rect fill="url(#skin)" height="36" rx="10" width="30" x="205" y="130">
+                        </rect>
+                        <!-- Head & Face -->
+                        <ellipse cx="220" cy="92" fill="url(#skin)" rx="34" ry="43">
+                        </ellipse>
+                        <circle cx="207" cy="88" fill="#302a2b" r="3">
+                        </circle>
+                        <circle cx="233" cy="88" fill="#302a2b" r="3">
+                        </circle>
+                        <path d="M210 113 Q220 120 230 113" fill="none" stroke="#8e5947" stroke-linecap="round" stroke-width="2.2">
+                        </path>
+                        <!-- Hair -->
+                        <path d="M185 86 Q180 34 220 34 Q260 34 255 86 Q250 56 220 58 Q190 56 185 86 Z" fill="#302a2b">
+                        </path>
+                        <!-- Slim Torso & Short Sleeves -->
+                        <path d="M205 156 Q220 169 235 156 L260 166 Q276 175 280 205 L263 212 L255 193 L258 340 H182 L185 193 L177 212 L160 205 Q164 175 180 166 Z" fill="url(#shirt)">
+                        </path>
+                        <!-- Left Arm (upper arm from sleeve to elbow, forearm to hand) -->
+                        <path d="M163 207 Q158 234 176 248 L195 235 L187 220 L178 230 L177 211 Z" fill="url(#skin)">
+                        </path>
+                        <!-- Right Arm (upper arm from sleeve to elbow, forearm to hand) -->
+                        <path d="M277 207 Q282 234 264 248 L245 235 L253 220 L262 230 L263 211 Z" fill="url(#skin)">
+                        </path>
+                        <!-- Hands Holding Center Object -->
+                        <rect fill="url(#skin)" height="34" rx="10" width="22" x="174" y="207">
+                        </rect>
+                        <rect fill="url(#skin)" height="34" rx="10" width="22" x="244" y="207">
+                        </rect>
+                    </svg>
+                    <div class="device">
+                        <div class="device-brand">
+                            ₿ WALLET
+                        </div>
+                        <div class="body">
+                            <label for="who">
+                                Whose wallet?
+                            </label>
+                            <select id="who">
+                                <option>
+                                    Alice
+                                </option>
+                                <option>
+                                    Bob
+                                </option>
+                                <option>
+                                    You
+                                </option>
+                                <option>
+                                    Miner
+                                </option>
+                            </select>
+                            <label>
+                                Available to send
+                            </label>
+                            <div class="balance" id="balance">
+                            </div>
+                            <div class="field">
+                                <div>
+                                    <label for="to">
+                                        Send to
+                                    </label>
+                                    <select id="to">
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="amount">
+                                        Amount (BTC)
+                                    </label>
+                                    <input id="amount" min="0.01" step="0.1" type="number" value="2"/>
+                                </div>
+                            </div>
+                            <button class="wide send" id="send">
+                                Send BTC →
+                            </button>
+                        </div>
+                        <div class="device-buttons">
+                            <i>
+                            </i>
+                            <i>
+                            </i>
+                        </div>
+                    </div>
+                    <button aria-expanded="false" class="zoom-toggle" id="zoom">
+                        Zoom into wallet ↗
+                    </button>
+                </div>
+            </section>
+            <section class="window" id="minerwin">
+                <div class="object-label">
+                    Mining machine
+                </div>
+                <div class="miner-stage" id="machineStage">
+                    <div class="machine">
+                        <div class="fan">
+                            <svg aria-hidden="true" viewBox="0 0 100 100">
+                                <g class="rotor" fill="#65737d">
+                                    <path d="M50 50 Q24 40 36 8 Q65 4 58 32Z" transform="rotate(0 50 50)">
+                                    </path>
+                                    <path d="M50 50 Q24 40 36 8 Q65 4 58 32Z" transform="rotate(60 50 50)">
+                                    </path>
+                                    <path d="M50 50 Q24 40 36 8 Q65 4 58 32Z" transform="rotate(120 50 50)">
+                                    </path>
+                                    <path d="M50 50 Q24 40 36 8 Q65 4 58 32Z" transform="rotate(180 50 50)">
+                                    </path>
+                                    <path d="M50 50 Q24 40 36 8 Q65 4 58 32Z" transform="rotate(240 50 50)">
+                                    </path>
+                                    <path d="M50 50 Q24 40 36 8 Q65 4 58 32Z" transform="rotate(300 50 50)">
+                                    </path>
+                                    <circle cx="50" cy="50" fill="#303b43" r="13" stroke="#89949a" stroke-width="2">
+                                    </circle>
+                                </g>
+                            </svg>
+                            <div class="grill">
+                            </div>
+                        </div>
+                        <div class="miner-panel">
+                            <div class="miner-screen">
+                                <div id="queue">
+                                </div>
+                                <div class="hash" id="hash">
+                                    Ready to work
+                                </div>
+                            </div>
+                            <button class="wide mine" id="mine">
+                                Mine next block
+                            </button>
+                        </div>
+                    </div>
+                    <svg class="cable" viewBox="0 0 250 45">
+                        <path d="M20 0V12Q20 36 60 36H213" fill="none" stroke="#090d12" stroke-width="9">
+                        </path>
+                        <rect fill="#10171b" height="17" rx="3" width="22" x="210" y="27">
+                        </rect>
+                        <path d="M232 31H244M232 40H244" stroke="#b6b9b9" stroke-width="3">
+                        </path>
+                    </svg>
+                    <span class="power-label">
+                        ⚡ Electricity
+                    </span>
+                </div>
+                <p style="font-size:12px">
+                    Miners compete to publish a new block, about every 10 minutes on average.
+                </p>
+            </section>
+        </div>
+        <div class="status" id="status" role="status">
+        </div>
+        <div class="terms">
+            A teaching simulation, not real bitcoin. Amounts, mining speed and rewards are simplified. The waiting room represents one view of the network.
+        </div>
+    </main>
+</body>
+</html>
