@@ -1,0 +1,1 @@
+bitcoin is NOT money
